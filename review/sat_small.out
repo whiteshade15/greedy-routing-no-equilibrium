@@ -1,0 +1,1 @@
+sat_check --small: metrics=2600 metrics where SAT NE-count != brute-force (definition) NE-count: 0

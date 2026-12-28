@@ -1,0 +1,24 @@
+my own construction of the 26-point matrix equals instance_26.txt: True
+original 26 points                                             n=26  SAT: NO NE    (rounds  80)  DFS: NO NE   claim: no NE
+16 points, no twins (author: has NE)                           n=16  SAT: NE FOUND (rounds  51)  DFS: NE FOUND (verified by definition)   author: NE
+twins only on h helpers (21 pts)                               n=21  SAT: NO NE    (rounds  88)  DFS: NO NE   
+twins only on g helpers (21 pts)                               n=21  SAT: NE FOUND (rounds  52)  DFS: NE FOUND   
+26 minus one twin h_{0,1} (25 pts)                             n=25  SAT: NE FOUND (rounds  58)  DFS: NE FOUND   
+26 minus one twin g_{0,1} (25 pts)                             n=25  SAT: NO NE    (rounds 107)  DFS: NO NE   
+level 102 replaced by 101                                      n=26  SAT: NE FOUND (rounds 121)  DFS: NE FOUND   
+level 102 replaced by 103 (ties with z-helper)                 n=26  SAT: NO NE    (rounds  71)  DFS: NO NE   
+no centre z (25 pts)                                           n=25  SAT: NE FOUND (rounds   0)  DFS: NE FOUND   
+helper-helper 200 -> 150 (same order)                          n=26  SAT: NO NE    (rounds  80)  DFS: NO NE   order-isomorphic: expect no NE
+core-core 10 -> 50 (same order)                                n=26  SAT: NO NE    (rounds  80)  DFS: NO NE   order-isomorphic: expect no NE
+helper-helper 200 -> 102 (order changed)                       n=26  SAT: NE FOUND (rounds 193)  DFS: NE FOUND   
+triplets instead of twins (36 pts)                             n=36  SAT: NO NE    (rounds  99)  DFS: -   expect no NE (same argument)
+levels renumbered 11..17 (order-isomorphic)                    n=26  SAT: NO NE    (rounds  80)  DFS: NO NE   order-isomorphic: expect no NE
+points relabelled by random permutation (seed 1)               n=26  SAT: NO NE    (rounds 140)  DFS: NO NE   expect no NE
+ties broken at random, strict order kept (seed 1, 312 distinct of 325) n=26  SAT: NE FOUND (rounds  81)  DFS: timeout   generic perturbation
+ties broken at random, strict order kept (seed 2, 306 distinct of 325) n=26  SAT: NE FOUND (rounds  56)  DFS: timeout   generic perturbation
+ties broken at random, strict order kept (seed 3, 302 distinct of 325) n=26  SAT: NE FOUND (rounds  75)  DFS: timeout   generic perturbation
+ties broken at random, strict order kept (seed 4, 303 distinct of 325) n=26  SAT: NE FOUND (rounds  80)  DFS: timeout   generic perturbation
+ties broken at random, strict order kept (seed 5, 309 distinct of 325) n=26  SAT: NE FOUND (rounds  62)  DFS: timeout   generic perturbation
+ties broken at random, strict order kept (seed 6, 305 distinct of 325) n=26  SAT: NE FOUND (rounds  74)  DFS: timeout   generic perturbation
+ties broken at random, strict order kept (seed 7, 309 distinct of 325) n=26  SAT: NE FOUND (rounds  91)  DFS: timeout   generic perturbation
+ties broken at random, strict order kept (seed 8, 304 distinct of 325) n=26  SAT: NE FOUND (rounds  71)  DFS: timeout   generic perturbation

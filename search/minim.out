@@ -1,0 +1,21 @@
+remove 17 -> NO PURE NASH EQUILIBRIUM (UNSAT after 34 refinement rounds), n=25
+remove 19 -> NO PURE NASH EQUILIBRIUM (UNSAT after 35 refinement rounds), n=24
+remove 21 -> NO PURE NASH EQUILIBRIUM (UNSAT after 38 refinement rounds), n=23
+remove 23 -> NO PURE NASH EQUILIBRIUM (UNSAT after 37 refinement rounds), n=22
+remove 25 -> NO PURE NASH EQUILIBRIUM (UNSAT after 39 refinement rounds), n=21
+remove 7 -> NASH EQUILIBRIUM FOUND after 27 rounds
+remove 9 -> NASH EQUILIBRIUM FOUND after 15 rounds
+remove 11 -> NASH EQUILIBRIUM FOUND after 28 rounds
+remove 13 -> NASH EQUILIBRIUM FOUND after 20 rounds
+remove 15 -> NASH EQUILIBRIUM FOUND after 29 rounds
+remove 16 -> NASH EQUILIBRIUM FOUND after 32 rounds
+remove 18 -> NASH EQUILIBRIUM FOUND after 37 rounds
+remove 20 -> NASH EQUILIBRIUM FOUND after 36 rounds
+remove 22 -> NASH EQUILIBRIUM FOUND after 35 rounds
+remove 24 -> NASH EQUILIBRIUM FOUND after 36 rounds
+remove 6 -> NASH EQUILIBRIUM FOUND after 27 rounds
+remove 8 -> NASH EQUILIBRIUM FOUND after 15 rounds
+remove 10 -> NASH EQUILIBRIUM FOUND after 28 rounds
+remove 12 -> NASH EQUILIBRIUM FOUND after 20 rounds
+remove 14 -> NASH EQUILIBRIUM FOUND after 29 rounds
+kept [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 22, 24] 21

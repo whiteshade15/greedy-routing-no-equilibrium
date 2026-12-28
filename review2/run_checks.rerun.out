@@ -1,0 +1,8 @@
+instance_26.txt rebuilt identically
+n=26, shift=0: Gram matrix positive definite, 25 positive pivots, min pivot/d^2 = 0.5823
+=> Euclidean in dimension 25
+n=21, shift=0: Gram matrix positive definite, 20 positive pivots, min pivot/d^2 = 0.5823
+=> Euclidean in dimension 20
+pentagon game: profiles checked 59049 pure NE: 0
+NO PURE NASH EQUILIBRIUM (UNSAT after 33 refinement rounds), n=26
+NO PURE NASH EQUILIBRIUM (UNSAT after 39 refinement rounds), n=21

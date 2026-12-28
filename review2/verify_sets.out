@@ -1,0 +1,24 @@
+OK   metric: symmetric, zero diagonal, triangle inequality; distinct values [1001, 1010, 1100, 1101, 1102, 1103, 1200] (7 values, 325 pairs)
+OK   matrix equals the verbal description of PROOF.md ('The instance') + 1000
+OK   every helper has exactly its two pair cores as nearest points (README 'Instance')
+OK   v in C(u,v) for all u != v (notation line)
+OK   step 1: C(a,x) = {x} for each helper x and each core a of its pair
+OK   step 1: every C(x,v), x helper, v != x, contains all five cores (hence a and b)
+OK   step 1: each core is in the pair of exactly 8 helpers [8, 8, 8, 8, 8]
+OK   step 2: C(u,z) = {z} for every core u
+OK   step 2: C(u,v) = {v,z} for cores u != v
+OK   step 2: C(z,v) = {v} for a core v
+OK   step 2: C(z,x) = {x} + cores for a helper x
+OK   step 2: z lies in no C(u,x), u core, x helper
+OK   step 3: non-pair helper x lies in exactly one set of u, C(u,x) = {x} + Q, Q a non-empty set of cores, twin gives {x'} + Q
+OK   step 3 (used silently): a pair helper of u lies in exactly one set of u, C(u,x) = {x}
+OK   step 4: Q sets are {u+1,u+2},{u+2,u+3},{u+3,u+4} (h_{u+1},h_{u+2},h_{u+3}), {u-1,u+1} (g_u), {u+1,u+2,u+3} (g_{u+2}), {u+2,u+3,u+4} (g_{u+3})
+     for u = 0: h_1,0:[1, 2], h_1,1:[1, 2], h_2,0:[2, 3], h_2,1:[2, 3], h_3,0:[3, 4], h_3,1:[3, 4], g_0,0:[1, 4], g_0,1:[1, 4], g_2,0:[1, 2, 3], g_2,1:[1, 2, 3], g_3,0:[2, 3, 4], g_3,1:[2, 3, 4]
+OK   step 4: each 3-element set contains at least one of the four pairs (number contained: [2, 2])
+OK   step 4 lifting: in all 160 situations (core u, J_u, hub edge owned by u or by z) the minimum reply size in the instance is 8 + [u owns the hub edge] + pentagon minimum, and the minimum replies are exactly: 8 pair helpers + (z if u owns it) + a minimum pentagon reply
+OK   step 3 consequence: no minimum reply of a core contains a non-pair helper
+OK   step 1 conclusion: a helper's reply can be minimum while a and b are both its neighbours only if both bought it (then S_x is empty)
+OK   step 2: the hub's unique minimum reply is the set of cores that did not buy it (no helper)
+OK   instance_21.txt = instance_26.txt restricted to points 0..15,16,18,20,22,24 (g twins t=1 removed), in that order
+     instance_21: distinct values [1001, 1010, 1100, 1101, 1102, 1103, 1200] for 210 pairs; g helpers have no twin there, so step 3 of PROOF.md does not apply to it
+ALL CHECKS PASSED

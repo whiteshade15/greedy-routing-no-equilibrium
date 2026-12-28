@@ -1,0 +1,1 @@
+metric with distances in {1001,1200}, n=8; sum b_i b_j d_ij^2 with b=(1,1,1,1,-1,-1,-1,-1), sum b=0: 2495968 (> 0, so not of negative type, so not Euclidean in any dimension)

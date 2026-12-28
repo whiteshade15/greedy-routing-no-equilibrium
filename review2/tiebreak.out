@@ -1,0 +1,12 @@
+seed 1001: 325 distinct of 325: NE FOUND (rounds 58); my local test of Lemma 1(c): True
+seed 1002: 325 distinct of 325: NE FOUND (rounds 151); my local test of Lemma 1(c): True
+seed 1003: 325 distinct of 325: NE FOUND (rounds 48); my local test of Lemma 1(c): True
+seed 1004: 325 distinct of 325: NE FOUND (rounds 76); my local test of Lemma 1(c): True
+seed 1005: 325 distinct of 325: NE FOUND (rounds 78); my local test of Lemma 1(c): True
+seed 1006: 325 distinct of 325: NE FOUND (rounds 93); my local test of Lemma 1(c): True
+seed 1007: 325 distinct of 325: NE FOUND (rounds 84); my local test of Lemma 1(c): True
+seed 1008: 325 distinct of 325: NE FOUND (rounds 57); my local test of Lemma 1(c): True
+
+real	0m4.027s
+user	0m4.016s
+sys	0m0.009s

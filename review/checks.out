@@ -1,0 +1,9 @@
+(A) n=26 symmetric=True zero_diagonal=True positive_offdiag=True triangle_violations=0 (of 17576 triples) distinct_distances=[1001, 1010, 1100, 1101, 1102, 1103, 1200]
+(B1) C(a,x)={x} for every helper x and both pair cores a: True;  every C(x,v) contains the pair of x: True (indeed all 5 cores: True)
+(B2) C(u,z)={z}, C(u,v)={v,z} for cores: True;  centre z: C(z,v)={v}, C(z,x)={x}∪cores (not discussed in PREUVE.md): True
+(B3) non-pair helper x lies only in C(u,x)={x}∪Q, Q⊆cores, twin gives {x'}∪Q: True
+(B4) the Q sets of core u are exactly {u+1,u+2},{u+2,u+3},{u+3,u+4},{u+4,u+1},{u+1,u+2,u+3},{u+2,u+3,u+4} with the stated helpers: True
+(B5) shapes of all C(u,v) for a core u (cores relative to u, x = one helper): [('x',), ('z',), ('1', 'z'), ('2', 'z'), ('3', 'z'), ('4', 'z'), ('1', '2', 'x'), ('1', '4', 'x'), ('2', '3', 'x'), ('3', '4', 'x'), ('1', '2', '3', 'x'), ('2', '3', '4', 'x')]
+(C) pentagon game: profiles=1048576 (of which with a doubly bought edge: 989527), pure NE=0 (with double edge: 0)
+(D) centred Gram matrix exact: positive semidefinite=True, rank=25, smallest pivot=250268.7  => isometric embedding in R^25 exists and in no lower dimension
+    (float cross-check) eigenvalues: min=-2.328e-10, second=475363.6, max=720087.9; #eig>1: 25
